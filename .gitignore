@@ -1,0 +1,21 @@
+# Experimental frontend
+frontend/
+
+# Experimental API and unfinished CLI
+ApiServer.java
+CLI_final.java
+
+# External libraries
+lib/
+
+# Compiled Java files
+target/
+*.class
+
+# IDE settings
+.vscode/
+.idea/
+
+# Node dependencies
+node_modules/
+dist/
