@@ -1,0 +1,9 @@
+id,title,description,status,priority,startDate,endDate,dueDate,estimatedDuration,important,urgent,tags
+1,Calculus Homework,Complete practice problems,NOT_STARTED,HIGH,,,2026-12-15,60,true,true,School;Math
+2,Biology Lab Report,Finish lab report,NOT_STARTED,HIGH,,,2026-12-16,90,true,false,School;Biology
+3,Internship Application,Update resume and apply,IN_PROGRESS,MEDIUM,2026-12-12,,2026-12-20,45,true,false,Career
+4,Laundry,Wash and organize clothes,NOT_STARTED,MEDIUM,,,,30,false,true,Personal
+5,Essay Outline,Prepare essay outline,NOT_STARTED,LOW,,,,30,false,false,School;English
+6,Programming Assignment,Complete Java implementation,DONE,HIGH,2026-12-01,2026-12-05,2026-12-06,120,true,true,School;CS2400
+7,Review Lecture Notes,Review previous lectures,NOT_STARTED,MEDIUM,,,2026-12-01,40,true,true,School
+8,"Read Chapters 3, 4","Review ""Merge Sort""",NOT_STARTED,LOW,,,,20,false,false,CS2400;Reading

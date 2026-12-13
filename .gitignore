@@ -1,9 +1,8 @@
 # Experimental frontend
 frontend/
 
-# Experimental API and unfinished CLI
+# Experimental API
 ApiServer.java
-CLI_final.java
 
 # External libraries
 lib/
@@ -11,6 +10,7 @@ lib/
 # Compiled Java files
 target/
 *.class
+tasks.csv
 
 # IDE settings
 .vscode/
